@@ -1,85 +1,109 @@
-SQL Project – University Project Management System
+SQL Competition Management Database
 
-About the Project
+Project Overview
 
-This project focuses on managing university projects, student teams, registrations, submissions and evaluations using PostgreSQL.
+This project is a PostgreSQL-based database system designed to manage competitions, teams, registrations, project submissions, and evaluations.
 
-The goal is to practice SQL concepts and solve practical database problems.
+The project demonstrates SQL database design, data management, analytical queries, views, functions, and triggers.
 
-Database Structure
+Project Structure
 
-The project includes tables such as:
+MyFirstProject/
+│
+├── SQL_Project/
+│   ├── 01_create_tables.sql
+│   ├── 02_insert_data.sql
+│   ├── 03_queries.sql
+│   └── 04_views_routines.sql
+│
+├── git_practice.txt
+└── README.md
 
-- Teams
-- Registrations
-- Submissions
-- Evaluations
-- Reviewers
+SQL Files
 
-SQL Query Explanations
+01 - Create Tables
 
-Q1. Basic Data Retrieval
+File: "01_create_tables.sql"
 
-Retrieves information from database tables using SELECT statements.
+This file contains the database structure.
 
-Q2. Filtering Data
+- Creates the necessary tables.
+- Defines primary keys and foreign keys.
+- Establishes relationships between tables.
+- Uses constraints to maintain data integrity.
 
-Uses WHERE conditions to filter records based on specific requirements.
+02 - Insert Data
 
-Q3. JOIN Operations
+File: "02_insert_data.sql"
 
-Combines information from multiple tables using INNER JOIN and LEFT JOIN.
+This file contains sample data for the database.
 
-Q4. Aggregation
+- Inserts data into the tables.
+- Adds competitions, teams, registrations, submissions, and evaluations.
+- Provides data for testing SQL queries.
 
-Uses COUNT(), SUM(), AVG(), MIN() and MAX() to calculate summary statistics.
+03 - SQL Queries
 
-Q5. GROUP BY and HAVING
+File: "03_queries.sql"
 
-Groups records and filters groups based on aggregate conditions.
+This file contains SQL queries for retrieving and analyzing data.
 
-Q6. Subqueries
+Topics covered:
 
-Scalar Subquery
+- SELECT statements
+- JOIN operations
+- GROUP BY and HAVING
+- Aggregate functions
+- Subqueries
+- Filtering and sorting
+- Data analysis queries
 
-Finds evaluations with a score above the overall average score.
+04 - Views and Routines
 
-- Uses AVG() inside a subquery.
-- Compares individual scores with the overall average.
+File: "04_views_routines.sql"
 
-IN Subquery
+This file implements advanced database functionality.
 
-Finds teams that submitted a project in the Energy category.
+Views
 
-- Uses IN to check whether team IDs exist in the subquery result.
-- Connects teams, registrations and submissions.
+- v_leaderboard – Displays competition rankings based on average evaluation scores.
+- v_team_status – Provides a status report for teams, including members, submissions, evaluations, and average scores.
+- v_competition_summary – Shows overall competition statistics, including registrations, approved registrations, submissions, and average scores.
 
-NOT EXISTS Subquery
+Function
 
-Finds teams that have never submitted a project.
+- fn_check_evaluation_allowed – Checks whether a submission is eligible for evaluation based on its registration status.
 
-- Uses NOT EXISTS.
-- Checks whether a matching submission exists for each team.
+Triggers
+
+- trg_evaluations_only_approved – Prevents evaluations of submissions that do not belong to approved registrations.
+- Additional trigger logic enforces evaluation rules and database integrity.
 
 Technologies Used
 
 - PostgreSQL
 - SQL
-- pgAdmin 4
+- PL/pgSQL
+- Visual Studio Code
 - Git
 - GitHub
 
-Skills Practiced
+Key Concepts
 
-- Database Design
-- CREATE TABLE and INSERT
-- Primary and Foreign Keys
-- JOIN Operations
+- Relational Database Design
+- Primary Keys and Foreign Keys
+- Constraints
+- JOINs
 - Aggregate Functions
-- GROUP BY and HAVING
 - Subqueries
-- EXISTS and NOT EXISTS
+- Window Functions
+- Views
+- Functions
+- Triggers
+- Database Integrity
 
-Author
+Project Goal
 
-Amin Cavadov 
+The goal of this project is to develop practical SQL skills by building a relational database, inserting data, writing analytical queries, and implementing advanced database logic.
+
+This project is part of my SQL learning journey and portfolio. 
