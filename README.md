@@ -1,92 +1,104 @@
-SQL Competition Management Database
+SQL Competition Management System
 
-Project Overview
+</p>📌 Project Overview
 
-This project is a PostgreSQL-based database system designed to manage competitions, teams, registrations, project submissions, and evaluations.
+This project is a relational database system designed to manage competitions, teams, participants, registrations, submissions, and evaluations.
 
-The project demonstrates SQL database design, data management, analytical queries, views, functions, and triggers.
+The main goal is to demonstrate practical SQL and PL/pgSQL skills through database design, data management, analytical queries, automation, and testing.
 
-Project Structure
+🗂️ Project Structure
 
-MyFirstProject/
+SQL_Project/
 │
-├── SQL_Project/
-│   ├── 01_create_tables.sql
-│   ├── 02_insert_data.sql
-│   ├── 03_queries.sql
-│   └── 04_views_routines.sql
+├── 01_create_tables.sql
+├── 02_insert_data.sql
+├── 03_queries.sql
+├── 04_views_routines.sql
+├── 05_tests.sql
+├── 06_demo_workflows.sql
 │
-├── git_practice.txt
-└── README.md
+└── diagrams/
+    ├── ER_Diagram.png
+    └── ER_Diagram.drawio
 
-SQL Files
+📚 Project Modules
 
-01 - Create Tables
+01 - Database Design
 
 File: "01_create_tables.sql"
 
-This file contains the database structure.
+- Creates relational database tables.
+- Defines Primary Keys and Foreign Keys.
+- Establishes relationships between entities.
+- Applies database constraints.
+- Ensures data integrity.
 
-- Creates the necessary tables.
-- Defines primary keys and foreign keys.
-- Establishes relationships between tables.
-- Uses constraints to maintain data integrity.
-
-02 - Insert Data
+02 - Data Insertion
 
 File: "02_insert_data.sql"
 
-This file contains sample data for the database.
-
-- Inserts data into the tables.
-- Adds competitions, teams, registrations, submissions, and evaluations.
-- Provides data for testing SQL queries.
+- Inserts sample records into database tables.
+- Adds competition, team, registration, submission, and evaluation data.
+- Prepares data for testing and analysis.
 
 03 - SQL Queries
 
 File: "03_queries.sql"
-
-This file contains SQL queries for retrieving and analyzing data.
-
-Topics covered:
 
 - SELECT statements
 - JOIN operations
 - GROUP BY and HAVING
 - Aggregate functions
 - Subqueries
-- Filtering and sorting
-- Data analysis queries
+- Window functions
+- Data filtering and sorting
 
 04 - Views and Routines
 
 File: "04_views_routines.sql"
 
-This file implements advanced database functionality.
+Views:
 
-Views
+- "v_leaderboard" – Displays competition rankings based on average evaluation scores.
+- "v_team_status" – Shows team activity and evaluation information.
+- "v_competition_summary" – Provides overall competition statistics.
 
-- v_leaderboard – Displays competition rankings based on average evaluation scores.
-- v_team_status – Provides a status report for teams, including members, submissions, evaluations, and average scores.
-- v_competition_summary – Shows overall competition statistics, including registrations, approved registrations, submissions, and average scores.
+Function:
 
-Function
+- "fn_check_evaluation_allowed" – Checks whether a submission is eligible for evaluation.
 
-- fn_check_evaluation_allowed – Checks whether a submission is eligible for evaluation based on its registration status.
+Triggers:
 
-Triggers
+- "trg_evaluations_only_approved" – Prevents evaluations for submissions without approved registrations.
+- Additional trigger logic for database integrity.
 
-- trg_evaluations_only_approved – Prevents evaluations of submissions that do not belong to approved registrations.
-- Additional trigger logic enforces evaluation rules and database integrity.
+05 - Tests
 
-## Entity Relationship Diagram (ERD)
+File: "05_tests.sql"
 
-This diagram illustrates the database structure, tables,
-primary keys, foreign keys, and relationships between entities.
+- Tests database constraints.
+- Checks relationships between tables.
+- Verifies functions and triggers.
+- Tests database operations and expected behavior.
 
-![Database ER Diagram](SQL_Project/diagrams/ER_Diagram.png)
+06 - Demo Workflows
 
-Technologies Used
+File: "06_demo_workflows.sql"
+
+- Demonstrates practical competition management scenarios.
+- Shows interactions between database tables.
+- Demonstrates registration and submission workflows.
+- Illustrates evaluation and competition management operations.
+
+🧩 Entity Relationship Diagram
+
+The ER Diagram illustrates the database architecture, including entities, attributes, primary keys, foreign keys, and relationships.
+
+"Database ER Diagram" (SQL_Project/diagrams/ER_Diagram.png)
+
+The editable diagram source is also included in the "diagrams" folder.
+
+🛠️ Technologies Used
 
 - PostgreSQL
 - SQL
@@ -94,23 +106,31 @@ Technologies Used
 - Visual Studio Code
 - Git
 - GitHub
+- Draw.io
 
-Key Concepts
+🎯 Key Learning Outcomes
+
+Through this project, I practiced:
 
 - Relational Database Design
-- Primary Keys and Foreign Keys
-- Constraints
-- JOINs
-- Aggregate Functions
-- Subqueries
+- Database Normalization
+- Primary and Foreign Keys
+- Constraints and Data Integrity
+- Advanced SQL Queries
+- Joins and Subqueries
 - Window Functions
-- Views
-- Functions
-- Triggers
-- Database Integrity
+- Views and Stored Routines
+- Functions and Triggers
+- Database Testing
+- Git Version Control
 
-Project Goal
+👨‍💻 Author
 
-The goal of this project is to develop practical SQL skills by building a relational database, inserting data, writing analytical queries, and implementing advanced database logic.
+Amin Cavadov
 
-This project is part of my SQL learning journey and portfolio. 
+
+This project is part of my continuous learning journey in SQL development and database management.
+
+---
+
+Built with PostgreSQL and a passion for learning databases. 
