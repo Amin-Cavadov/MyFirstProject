@@ -79,6 +79,13 @@ Triggers
 - trg_evaluations_only_approved – Prevents evaluations of submissions that do not belong to approved registrations.
 - Additional trigger logic enforces evaluation rules and database integrity.
 
+## Entity Relationship Diagram (ERD)
+
+This diagram illustrates the database structure, tables,
+primary keys, foreign keys, and relationships between entities.
+
+![Database ER Diagram](SQL_Project/diagrams/ER_Diagram.png)
+
 Technologies Used
 
 - PostgreSQL
