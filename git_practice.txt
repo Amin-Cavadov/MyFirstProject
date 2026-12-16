@@ -1,0 +1,7 @@
+My Git Learning Journey 
+
+Today I learned:
+- Git status
+- Git add
+- Git commit
+- Git push
